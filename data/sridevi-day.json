@@ -25434,13 +25434,13 @@
   {
     "date": "2026-12-02",
     "openPana": "460",
-    "closePana": null,
-    "jodi": null,
-    "status": "open",
-    "updatedAt": "2026-12-02T06:32:21.491Z",
+    "jodi": "09",
+    "closePana": "180",
+    "status": "closed",
+    "updatedAt": "2026-12-02T08:24:35.270Z",
     "provenance": {
-      "dateBasis": "owner-approved-publication-window",
-      "observedAt": "2026-12-02T06:32:21.491Z",
+      "dateBasis": "dated-source-agreement",
+      "observedAt": "2026-12-02T08:24:36.346Z",
       "sources": [
         "https://matka-tips.org/record-chart/sridevi-jodi",
         "https://sattamatkajodi.com/record/sridevi-satta-penal-chart.php"
