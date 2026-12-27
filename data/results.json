@@ -23274,13 +23274,13 @@
   {
     "date": "2026-12-27",
     "openPana": "150",
-    "closePana": null,
-    "jodi": null,
-    "status": "open",
-    "updatedAt": "2026-12-27T14:14:30.731Z",
+    "jodi": "60",
+    "closePana": "136",
+    "status": "closed",
+    "updatedAt": "2026-12-27T15:15:30.136Z",
     "provenance": {
-      "dateBasis": "owner-approved-publication-window",
-      "observedAt": "2026-12-27T14:14:30.731Z",
+      "dateBasis": "dated-source-agreement",
+      "observedAt": "2026-12-27T15:15:30.453Z",
       "sources": [
         "https://matka-tips.org/record-chart/sridevi-night-jodi",
         "https://khabar.bet/sridevi-night-matka-chart"
